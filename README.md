@@ -10,7 +10,7 @@ Fall 2026 repo for in class code
 * RStudio
 * R Markdown
 
-## Skills used in the final project (ISA 401)
+## Skills used in the final project
 
 Team project: [movie-box-office-analysis](https://github.com/izb04/movie-box-office-analysis) | [Tableau dashboard](https://public.tableau.com/app/profile/isobel.bartels/viz/401_movie-box-office-analysis/PredictingMovieBox-OfficePerformance)
 
